@@ -3,13 +3,13 @@
 
 ![](https://github.com/julienGautier77/visu/blob/master/visu/icons/Capture%20d%E2%80%99%C3%A9cran%202020-03-23%20%C3%A0%2009.50.40.png)
 
-## open button 
+## Open button 
 Open file : supported files : .txt .TIFF . SPE(princeton file). .SFI(andor file)   
 shortcut crtl+o
 ## Save button 
 save file in txt or tiff format. File format can be choose in option (see option button)  
 shortcut crtl+s
-## autoSave 
+## AutoSave 
 save automatically file when receiving new data (see fonction SEE.newDataReceived)
 ## bg Substraction 
 soustract background file. File background can be choose in option (see option button)
@@ -25,11 +25,12 @@ The position of the cross is saved in the .ini file and appear at the same posit
 fwhm can be show on plot profile (in option widget)  
 ## Zoom
 Slider to zoom the image on the cross
-## autoScale 
-to switch on or of off the autoScale colors of the image
+## AutoScale 
+to switch on or off the autoScale 
+When is set to ON the image automatically select levels based on the maximum and minimum values in the data.
 ## Contrast control 
 crlt+"+" increase the constrast
-   crlt+ "-" decrease the constrast
+crlt+ "-" decrease the constrast
 ## hist
 Show histogram of the image
 ## Color
@@ -44,7 +45,8 @@ Apply a gaussian or a median filter
 ## Plot
 Plot profile along a line or on the mean (fellowing x axis) if rectangle option  is choosen
 ## Meas
-widget to show  min max  mean  sum ... of the total image  or a  part  of  it (cerlce or circular)
+widget to show  min max  mean  sum ... of the total image  or a  part  of  it (cerlce or circular)  
+shortCut crtl+"m"
 ##FFT
 widget to calculated 2D fast fourrier trasform or 1D  FFT  if line is choosen
 ## line
