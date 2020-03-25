@@ -6,7 +6,7 @@
 ## open button : 
 Open file : supported files : .txt .TIFF . SPE(princeton file). .SFI(andor file) 
 shortcut crtl+o
-## Save button 👍:
+## Save button :
 save file in txt or tiff format. File format can be choose in option (see option button)
 shortcut crtl+s
 ## autoSave :
