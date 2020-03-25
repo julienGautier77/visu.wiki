@@ -26,7 +26,7 @@ Slider to zoom the image on the cross
 to switch on or of off the autoScale colors of the image
 ## Contrast control 
 crlt+"+" increase the constrast
-crlt+ "-" decrease the constrast
+   crlt+ "-" decrease the constrast
 ## hist
 Show histogram of the image
 ## Color
