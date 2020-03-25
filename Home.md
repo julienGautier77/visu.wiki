@@ -12,6 +12,7 @@ shortcut crtl+s
 ## autoSave :
 save automatically file when receiving new data (see fonction SEE.newDataReceived)
 bg Substraction : soustract background file. File background can be choose in option (see option button)
-## Option button : widget to choose background file path, where to auto save, file name to autosave 
+## Option button : 
+widget to choose background file path, where to auto save, file name to autosave 
 you can also you. pixel format and scale the axis image
 
