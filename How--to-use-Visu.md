@@ -1,4 +1,4 @@
-# How to use visu 
+By default a gaussian picture is shown
 
 
 ![](https://github.com/julienGautier77/visu/blob/master/visu/icons/Capture%20d%E2%80%99%C3%A9cran%202020-03-23%20%C3%A0%2009.50.40.png)
