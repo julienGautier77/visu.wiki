@@ -1,0 +1,12 @@
+# class SEE 
+## SEE (file=None,  path=None, confpath=None, confMot=None, name='VISU', aff='right')
+file = name of the file to open  
+        path=path of the file to open   
+        confpath=path   of  the ini file  
+        file name of the ini file if =None ini file will be the one in visu folder  
+        confMot usefull if RSAI motors is read  
+        name= name of the item  in the ini file could be usfull if there is more than two visu widget open in the  same   time  
+        default is  VISU  
+        aff = display button on the  right or on the left 
+##  SEE.newDataReceived(self,data) 
+display data when it is used  
