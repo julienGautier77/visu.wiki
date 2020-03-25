@@ -33,7 +33,22 @@ Show histogram of the image
 switch color or grey
 ## Max
 Force the cross to be on  the image maximum
-
-
+## Encercled
+Widget to calculate the enclercled sum on a chosen radius
+in automatic mode the raduis of the cercle is the fwhm
+## Filter
+Apply a gaussian or a median filter
+## Plot
+Plot profile along a line or on the mean (fellowing x axis) if rectangle option  is choosen
+## Meas
+widget to show  min max  mean  sum ... of the total image  or a  part  of  it (cerlce or circular)
+##FFT
+widget to calculated 2D fast fourrier trasform or 1D  FFT  if line is choosen
+## line
+add line on the image
+## rect
+add rectangle on the image
+## circ
+add circle on the image
 
 
