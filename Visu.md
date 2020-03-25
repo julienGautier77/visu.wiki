@@ -11,8 +11,29 @@ save file in txt or tiff format. File format can be choose in option (see option
 shortcut crtl+s
 ## autoSave :
 save automatically file when receiving new data (see fonction SEE.newDataReceived)
-bg Substraction : soustract background file. File background can be choose in option (see option button)
+## bg Substraction :
+soustract background file. File background can be choose in option (see option button)
 ## Option button : 
-widget to choose background file path, where to auto save, file name to autosave 
-you can also you. pixel format and scale the axis image
+Widget to choose background file path, where to auto save, file name to autosave 
+Pixel format can be set and scale the axis image
+fhwm can be calculated
+## Cross
+Show cross and plot profile
+fwhm can be show on plot profile (in option widget)
+## Zoom
+Slider to zoom the image on the cross
+## autoScale 
+to switch on or of off the autoScale colors of the image
+## Contrast control 
+crlt+"+" increase the constrast
+crlt+ "-" decrease the constrast
+## hist
+Show histogram of the image
+## Color
+switch color or grey
+## Max
+Force the cross to be on  the image maximum
+
+
+
 
