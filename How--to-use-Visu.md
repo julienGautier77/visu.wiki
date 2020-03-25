@@ -4,22 +4,25 @@
 ![](https://github.com/julienGautier77/visu/blob/master/visu/icons/Capture%20d%E2%80%99%C3%A9cran%202020-03-23%20%C3%A0%2009.50.40.png)
 
 ## open button : 
-Open file : supported files : .txt .TIFF . SPE(princeton file). .SFI(andor file) 
+Open file : supported files : .txt .TIFF . SPE(princeton file). .SFI(andor file)   
 shortcut crtl+o
 ## Save button :
-save file in txt or tiff format. File format can be choose in option (see option button)
+save file in txt or tiff format. File format can be choose in option (see option button)  
 shortcut crtl+s
 ## autoSave :
 save automatically file when receiving new data (see fonction SEE.newDataReceived)
 ## bg Substraction :
 soustract background file. File background can be choose in option (see option button)
 ## Option button : 
-Widget to choose background file path, where to auto save, file name to autosave 
-Pixel format can be set and scale the axis image
-fhwm can be calculated
+Widget to choose background file path, where to auto save, file name to autosave  
+Pixel format can be set and scale the axis image  
+fhwm can be calculated  
 ## Cross
-Show cross and plot profile
-fwhm can be show on plot profile (in option widget)
+Show cross and plot profile   
+Mouse can be  blocked  by keyboard(ctrl+"b" to block ctrl+"d" to unblock) or/and by mouse click  
+cross  apear in red when it  is blocked by keyboard
+The position of the cross is saved in the .ini file and appear at the same position when restarting 
+fwhm can be show on plot profile (in option widget)  
 ## Zoom
 Slider to zoom the image on the cross
 ## autoScale 
